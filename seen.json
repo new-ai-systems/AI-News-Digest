@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://modaic.dev/blog/latency-doesnt-lie",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://opensec.in/blog/nfs2root-cve-2026-99362",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
-    "link": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
-    "seen_at": "2026-11-26T02:43:49.399855+00:00"
-  },
-  {
     "link": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
     "seen_at": "2026-11-26T18:11:30.403823+00:00"
   },
@@ -278,5 +238,45 @@
   {
     "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
     "seen_at": "2026-11-29T01:09:02.037372+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://pequalnp.com/pnp",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://danilafe.com/blog/verifiable_language/",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2609.37693",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "https://bbenchoff.com/pages/Salesforce.html",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
+  },
+  {
+    "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "seen_at": "2026-11-29T16:46:47.004032+00:00"
   }
 ]
