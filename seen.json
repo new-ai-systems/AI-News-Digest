@@ -198,5 +198,45 @@
   {
     "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
     "seen_at": "2026-12-02T05:28:19.765455+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://deepmind.google/models/gemma/cellgemma/",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "seen_at": "2026-12-02T16:00:07.907307+00:00"
   }
 ]
