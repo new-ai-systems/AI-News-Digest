@@ -1,85 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://pequalnp.com/pnp",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://danilafe.com/blog/verifiable_language/",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2609.37693",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://bbenchoff.com/pages/Salesforce.html",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-    "seen_at": "2026-11-29T16:46:47.004032+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2611.27425",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://radar.cloudflare.com/post-quantum",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://vedder.io/misc/end_of_robot_learning.html",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
-    "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-    "seen_at": "2026-11-30T01:52:51.502510+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
     "seen_at": "2026-11-30T20:53:59.311104+00:00"
   },
@@ -238,5 +158,45 @@
   {
     "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
     "seen_at": "2026-12-02T16:00:07.907307+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "seen_at": "2026-12-03T09:53:25.924440+00:00"
   }
 ]
