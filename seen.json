@@ -1,85 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://spectrum.ieee.org/sram-memory-z2ram",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "seen_at": "2026-12-02T05:28:19.765455+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://deepmind.google/models/gemma/cellgemma/",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
-    "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-    "seen_at": "2026-12-02T16:00:07.907307+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
     "seen_at": "2026-12-03T09:53:25.924440+00:00"
   },
@@ -238,5 +158,45 @@
   {
     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "seen_at": "2026-12-05T02:22:08.057580+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://github.com/openai/mcpfs",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://github.com/microtun/microtun-boot",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "seen_at": "2026-12-05T16:51:30.460401+00:00"
   }
 ]
