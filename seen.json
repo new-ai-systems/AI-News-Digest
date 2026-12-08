@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundgroundbreaking-3nm",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://github.com/needlestack/lest-c64",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "seen_at": "2026-12-05T02:22:08.057580+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "seen_at": "2026-12-05T16:51:30.460401+00:00"
   },
@@ -238,5 +198,45 @@
   {
     "link": "https://www.obdev.at/products/littlesnitch/index.html",
     "seen_at": "2026-12-07T21:28:47.907116+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://mrbruh.com/zoom/",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://cohere.com/blog/transcribe-2",
+    "seen_at": "2026-12-08T06:42:16.210290+00:00"
   }
 ]
