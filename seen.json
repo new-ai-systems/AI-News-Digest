@@ -1,85 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://github.com/openai/mcpfs",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://github.com/microtun/microtun-boot",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-    "seen_at": "2026-12-05T16:51:30.460401+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://qichat.ai/",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://d20bench.com",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://www.openbridge.no",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
-    "link": "https://mistral.ai/products/vibe/",
-    "seen_at": "2026-12-06T01:34:24.461357+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "seen_at": "2026-12-06T16:51:22.402344+00:00"
   },
@@ -238,5 +158,45 @@
   {
     "link": "https://cohere.com/blog/transcribe-2",
     "seen_at": "2026-12-08T06:42:16.210290+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
+  },
+  {
+    "link": "https://ipinfo.io/blog/state-of-the-internet-2026",
+    "seen_at": "2026-12-09T04:38:30.816388+00:00"
   }
 ]
