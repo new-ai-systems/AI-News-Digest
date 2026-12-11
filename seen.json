@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
-    "link": "https://www.obdev.at/products/littlesnitch/index.html",
-    "seen_at": "2026-12-07T21:28:47.907116+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
     "seen_at": "2026-12-08T06:42:16.210290+00:00"
   },
@@ -198,5 +158,45 @@
   {
     "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
     "seen_at": "2026-12-10T08:46:16.014030+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
+  },
+  {
+    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "seen_at": "2026-12-11T01:11:43.352436+00:00"
   }
 ]
