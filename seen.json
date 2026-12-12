@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://twitter.com/i/trending/2130681329087906197",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://weightspacelabs.ai/theta/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launch-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "seen_at": "2026-12-09T23:08:34.103721+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
     "seen_at": "2026-12-10T08:46:16.014030+00:00"
   },
@@ -238,5 +198,45 @@
   {
     "link": "https://rdui.app",
     "seen_at": "2026-12-12T10:29:06.413212+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://github.com/dadanobel/ptolemy",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://no-slop-ui.dev/",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "seen_at": "2026-12-12T23:44:51.373647+00:00"
   }
 ]
