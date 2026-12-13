@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://claude.com/resources/articles/explore-artifacts",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://github.com/facebookresearch/universal-brain",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "seen_at": "2026-12-10T08:46:16.014030+00:00"
-  },
-  {
     "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
     "seen_at": "2026-12-11T01:11:43.352436+00:00"
   },
@@ -278,5 +238,45 @@
   {
     "link": "https://github.com/Pauli1Go/a12z-linux",
     "seen_at": "2026-12-13T08:26:17.416642+00:00"
+  },
+  {
+    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://gravitylinux.org/blog/m4-release/",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://azure.status.microsoft/en-us/status",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "seen_at": "2026-12-13T23:31:45.507633+00:00"
   }
 ]
