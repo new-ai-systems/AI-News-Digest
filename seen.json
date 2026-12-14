@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
-    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "seen_at": "2026-12-11T01:11:43.352436+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
     "seen_at": "2026-12-11T10:04:04.981602+00:00"
   },
@@ -278,5 +238,45 @@
   {
     "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
     "seen_at": "2026-12-13T23:31:45.507633+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.17398",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.17405",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.17453",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.17637",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.17689",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.17804",
+    "seen_at": "2026-12-14T08:57:12.093613+00:00"
   }
 ]
