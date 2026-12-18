@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.19228",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.19557",
-    "seen_at": "2026-12-15T14:56:41.872493+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "seen_at": "2026-12-16T03:30:42.264363+00:00"
   },
@@ -318,5 +278,45 @@
   {
     "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
     "seen_at": "2026-12-18T14:44:44.896500+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://github.com/anthropics/rattle",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "seen_at": "2026-12-18T23:29:05.637632+00:00"
   }
 ]
