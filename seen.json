@@ -1,85 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://blog.comma.ai/openpilot1.0/",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://github.com/lostfnm/hotd0g",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://github.com/cleett/amda",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-    "seen_at": "2026-12-16T03:30:42.264363+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://sparkyniner.github.io/undertone/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://openintelligence.foundation/protect-open-models/",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
-    "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "seen_at": "2026-12-16T09:10:51.979837+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
     "seen_at": "2026-12-16T18:41:20.540728+00:00"
   },
@@ -318,5 +238,37 @@
   {
     "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
     "seen_at": "2026-12-18T23:29:05.637632+00:00"
+  },
+  {
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://opendingo.com/research/2026-11-popular-websites",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50960937",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://mlnews.fyi/",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50962809",
+    "seen_at": "2026-12-19T13:53:38.937198+00:00"
   }
 ]
