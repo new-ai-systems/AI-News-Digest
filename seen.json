@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-    "seen_at": "2026-12-17T01:21:27.813687+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
     "seen_at": "2026-12-17T14:54:43.136597+00:00"
   },
@@ -270,5 +230,45 @@
   {
     "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
     "seen_at": "2026-12-19T22:53:46.129217+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://colinhacks.com/essays/typescript-content-mappers",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://github.com/gianklug/esp-dect",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=50975131",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://github.com/LEXUGE/robotic",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+    "seen_at": "2026-12-20T14:07:54.058672+00:00"
   }
 ]
