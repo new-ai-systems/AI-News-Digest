@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://github.com/wojfil/iskierka",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://github.com/deepseek-ai/3fs",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://octopus-os.si/experiments/silent-earth/",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
-    "link": "https://luxir.org/",
-    "seen_at": "2026-12-20T23:17:25.857833+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
     "seen_at": "2026-12-21T17:39:09.584484+00:00"
   },
@@ -238,5 +198,45 @@
   {
     "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
     "seen_at": "2026-12-23T15:33:56.411292+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "seen_at": "2026-12-24T00:09:12.748829+00:00"
   }
 ]
