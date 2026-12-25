@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://www.vals.ai/research/hand-built-language-model",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.31832",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.31782",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://arxiv.org/abs/2612.31826",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
-    "link": "https://developer.bosch-homecomfortgroup.com/",
-    "seen_at": "2026-12-22T15:36:53.034182+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "seen_at": "2026-12-23T00:16:54.111510+00:00"
   },
@@ -278,5 +238,45 @@
   {
     "link": "https://arxiv.org/abs/2612.38225",
     "seen_at": "2026-12-25T15:30:23.110802+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://aaryan1524.github.io/Visualize/",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://github.com/daedlock/hyperbox",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://freenet.org/about/news/freenet-1-0/",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://github.com/italianconcerto/roguelm",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
+  },
+  {
+    "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "seen_at": "2026-12-25T23:49:25.308070+00:00"
   }
 ]
