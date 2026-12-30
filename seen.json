@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://namios.dev/",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/google-gemini-ai-gems-are-coming-skills-and-theyre-free-for-everyone-to-use/",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://rysana.com/ftlc",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
-    "link": "https://github.com/RavenscarAI/WholeChip",
-    "seen_at": "2026-12-26T23:29:41.433824+00:00"
-  },
-  {
     "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "seen_at": "2026-12-27T15:07:38.316344+00:00"
   },
@@ -238,5 +198,45 @@
   {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "seen_at": "2026-12-29T16:15:50.628292+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-more-profitable-than-its-cars/",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://github.com/simeronAI/marlin",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://john-leitch.github.io/win31.html",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://github.com/kpdyer/dualcoll",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://pentester.ca/blog/troomi",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "seen_at": "2026-12-30T01:16:06.130352+00:00"
   }
 ]
