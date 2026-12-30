@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://eprint.iacr.org/2026/3595",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://www.nippon.com/en/articles/-/58275",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://dither-lang.netlify.app/",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
-    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "seen_at": "2026-12-27T15:07:38.316344+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "seen_at": "2026-12-27T23:38:19.751562+00:00"
   },
@@ -238,5 +198,45 @@
   {
     "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
     "seen_at": "2026-12-30T01:16:06.130352+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-of-neural-implant-trainer/",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "seen_at": "2026-12-30T15:54:03.366987+00:00"
   }
 ]
