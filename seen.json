@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "http://chunkofcoal.com/posts/gpu-json/",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
-    "link": "https://tinyapps.org/",
-    "seen_at": "2026-12-27T23:38:19.751562+00:00"
-  },
-  {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
     "seen_at": "2026-12-28T18:40:27.070442+00:00"
   },
@@ -238,5 +198,45 @@
   {
     "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "seen_at": "2026-12-30T15:54:03.366987+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://csrc.nist.gov/projects/crypto-transitions",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://arxiv.org/abs/2612.40127",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://ladybird.org/posts/windows-alpha/",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://www.jonathanlhuang.com/llms/",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
+  },
+  {
+    "link": "https://github.com/xraymemory/shrooms.md",
+    "seen_at": "2026-12-31T00:57:27.490755+00:00"
   }
 ]
