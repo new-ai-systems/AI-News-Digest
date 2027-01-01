@@ -1,45 +1,5 @@
 [
   {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://lava.security/blog/ansible-galaxy-compromise",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://www.openssh.org/releasenotes.html",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
-    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-    "seen_at": "2026-12-28T18:40:27.070442+00:00"
-  },
-  {
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "seen_at": "2026-12-29T02:51:50.984614+00:00"
   },
@@ -278,5 +238,45 @@
   {
     "link": "https://github.com/sunmodza/picgrep",
     "seen_at": "2026-12-31T16:01:42.136980+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://security.plaud.ai/notice",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://github.com/exoharness/firecracker-macos",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://fil-c.org/forks",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://orlp.net/blog/anchorsort/",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://river.ai/river-1-base",
+    "seen_at": "2027-01-01T01:18:46.358922+00:00"
   }
 ]
