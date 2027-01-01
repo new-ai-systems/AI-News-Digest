@@ -1,85 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://github.com/LayoutXML/Umber-Finch-check",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://github.com/facebookresearch/stem-fission",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-    "seen_at": "2026-12-29T02:51:50.984614+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "seen_at": "2026-12-29T16:15:50.628292+00:00"
-  },
-  {
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
     "seen_at": "2026-12-30T01:16:06.130352+00:00"
   },
@@ -278,5 +198,45 @@
   {
     "link": "https://river.ai/river-1-base",
     "seen_at": "2027-01-01T01:18:46.358922+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://thrl.ing/",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://timjansen.id/p/feed/post/21",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://news.ycombinator.com/item?id=51145835",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://github.com/ianchitdas/Cadence",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
+  },
+  {
+    "link": "https://github.com/openai/codex/issues/71902",
+    "seen_at": "2027-01-01T16:26:13.440300+00:00"
   }
 ]
